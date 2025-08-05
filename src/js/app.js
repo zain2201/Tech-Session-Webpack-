@@ -1,3 +1,5 @@
+import { secretButton, secretParagraph } from "./dom-selector";
+
 var showSecret = false;
 
 secretButton.addEventListener("click", toggleSecretState);
